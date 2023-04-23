@@ -13,4 +13,4 @@
   - [Namespaced Imports](https://github.com/bash-bits/bb-import/wiki/Namespaced-Imports)
   - [Explicit Imports](https://github.com/bash-bits/bb-import/wiki/Explicit-Imports)
   - [Relative Imports](https://github.com/bash-bits/bb-import/wiki/Relative-Imports)
-- [Installation]()
+- [Installation](https://github.com/bash-bits/bb-import/wiki/Installation)
