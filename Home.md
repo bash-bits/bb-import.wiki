@@ -9,18 +9,3 @@
 <h1 align="center"><a href="https://github.com/bash-bits/bb-import/wiki">BB-Import Documentation v-1.0.0</a></h1>
 
 <h3 align="center">Documentation Wiki for the<br /><br />`Bash-Bits Import Module`</h3>
-
-- [API]()
-- [Authentication]()
-- [Caching]()
-  - [Cache Location]()
-- [Config]()
-- [Imports]()
-  - [Implicit Imports]()
-    - [Bash-Bits Official Core Modules]()
-    - [BB-Functions Module]()
-    - [BB-Regex Module]()
-  - [Namespaced Imports]()
-  - [Explicit Imports]()
-  - [Relative Imports]()
-- [Installation]()
