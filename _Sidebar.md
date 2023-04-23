@@ -1,4 +1,4 @@
-### [**HOME**](https://github.com/bash-bits/bb-import/wiki/API)
+### [**HOME**](https://github.com/bash-bits/bb-import/wiki)
 
 - [API](https://github.com/bash-bits/bb-import/wiki/API)
 - [Authentication](https://github.com/bash-bits/bb-import/wiki/Authentication)
