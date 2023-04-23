@@ -10,7 +10,7 @@
     - [Bash-Bits Official Core Modules](https://github.com/bash-bits/bb-import/wiki/Implicit-Imports)
     - [BB-Functions Module](https://github.com/bash-bits/bb-import/wiki/Implicit-Imports)
     - [BB-Regex Module](https://github.com/bash-bits/bb-import/wiki/Implicit-Imports)
-  - [Namespaced Imports]()
+  - [Namespaced Imports](https://github.com/bash-bits/bb-import/wiki/Namespaced-Imports)
   - [Explicit Imports]()
   - [Relative Imports]()
 - [Installation]()
