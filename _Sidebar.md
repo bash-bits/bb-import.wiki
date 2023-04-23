@@ -1,7 +1,7 @@
 ### [**HOME**](https://github.com/bash-bits/bb-import/wiki/API)
 
 - [API](https://github.com/bash-bits/bb-import/wiki/API)
-- [Authentication]()
+- [Authentication](https://github.com/bash-bits/bb-import/wiki/Authentication)
 - [Caching]()
   - [Cache Location]()
 - [Config]()
