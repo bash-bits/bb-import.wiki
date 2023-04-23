@@ -4,7 +4,7 @@
 - [Authentication](https://github.com/bash-bits/bb-import/wiki/Authentication)
 - [Caching](https://github.com/bash-bits/bb-import/wiki/Caching)
   - [Cache Location](https://github.com/bash-bits/bb-import/wiki/Caching#-cache-location)
-- [Config]()
+- [Config](https://github.com/bash-bits/bb-import/wiki/Config)
 - [Imports]()
   - [Implicit Imports]()
     - [Bash-Bits Official Core Modules]()
