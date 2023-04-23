@@ -2,8 +2,8 @@
 
 - [API](https://github.com/bash-bits/bb-import/wiki/API)
 - [Authentication](https://github.com/bash-bits/bb-import/wiki/Authentication)
-- [Caching]()
-  - [Cache Location]()
+- [Caching](https://github.com/bash-bits/bb-import/wiki/Caching)
+  - [Cache Location](https://github.com/bash-bits/bb-import/wiki/Caching)
 - [Config]()
 - [Imports]()
   - [Implicit Imports]()
