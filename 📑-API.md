@@ -1,5 +1,3 @@
-# [📑 API](README.md)
-
 ## 🔸 `bb::import '$url'`
 
 The core `bb-import` function, downloads the script defined by the `$url` argument and caches it to the local file system.  Finally, it sources the downloaded script, making it instantly available to you.
